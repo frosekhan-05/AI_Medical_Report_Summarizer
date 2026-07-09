@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+backend.zip
+backend/target/
+target/
+*.jar
+
